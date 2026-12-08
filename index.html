@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nova Core | Monitoramento em tempo real para motores elétricos</title>
+  <meta name="description" content="Temperatura e vibração em um só sistema, com painel de acompanhamento e alertas de falhas.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <a href="#inicio" class="logo" aria-label="Nova Core"><img src="img/novacore-logo.png" alt="Nova Core"></a>
+  <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+  <nav class="nav" id="nav">
+    <a href="#inicio">Início</a>
+    <a href="#desafio">Desafio</a>
+    <a href="#funcionalidades">Funcionalidades</a>
+    <a href="#funcionamento">Funcionamento</a>
+    <a href="#equipe">Equipe</a>
+    <a href="https://github.com/MonicaJunquetti/novacore" class="btn-pill" target="_blank" rel="noopener noreferrer">Ver arquitetura</a>
+  </nav>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero container" id="inicio">
+    <div class="hero-text">
+      <p class="eyebrow">Manutenção preditiva</p>
+      <h1>Monitoramento em <span class="accent">tempo real</span> para motores elétricos</h1>
+      <p class="lead">Temperatura e vibração em um só sistema, com painel de acompanhamento e alertas de falhas.</p>
+      <div class="actions">
+        <a href="https://drive.google.com/drive/folders/1yEzVL_ZWv3eJkoX4RGt-W4tGFXTPFblG" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Fazer download</a>
+        <a href="https://github.com/MonicaJunquetti/novacore" class="btn btn-outline" target="_blank" rel="noopener noreferrer">Ver arquitetura <svg width="8" height="10" viewBox="0 0 8 10" aria-hidden="true"><path d="M0 0l8 5-8 5z" fill="currentColor"/></svg></a>
+      </div>
+    </div>
+
+    <div class="dash" aria-label="Prévia do dashboard">
+      <div class="dash-top">
+        <strong>Dashboard</strong>
+        <div class="seg" role="tablist" aria-label="Período">
+          <button role="tab" data-range="hora" aria-selected="false">Hora</button>
+          <button role="tab" data-range="dia" aria-selected="true" class="active">Dia</button>
+          <button role="tab" data-range="semana" aria-selected="false">Semana</button>
+        </div>
+      </div>
+      <div class="legend">
+        <span><i class="dot green"></i>Normal</span>
+        <span><i class="warn">▲</i>Alerta</span>
+        <span><i class="dot red"></i>Crítico</span>
+      </div>
+      <ul class="motors">
+        <li class="m-crit"><i class="dot red"></i><b>MTR-001</b><small>Setor A &nbsp; Bancada 1</small><em>Crítico</em></li>
+        <li class="m-warn"><i class="warn">▲</i><b>MTR-001</b><small>Setor B &nbsp; Bancada 2</small><em>Alerta</em></li>
+        <li class="m-ok"><i class="dot green"></i><b>MTR-001</b><small>Setor C &nbsp; Bancada 3</small><em>Normal</em></li>
+      </ul>
+      <div class="chart-box">
+        <span>Temperatura (°C)</span>
+        <svg id="chart" viewBox="0 0 400 120" preserveAspectRatio="none" role="img" aria-label="Gráfico de temperatura"></svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- NÚMEROS -->
+  <section class="stats container" aria-label="Números do projeto">
+    <div><strong>R$72,73</strong><span>Custo por unidade</span></div>
+    <div><strong>2 variáveis</strong><span>Temperatura e vibração</span></div>
+    <div><strong>Tempo real</strong><span>Dados em dashboard e alertas de falha</span></div>
+  </section>
+
+  <!-- PROBLEMA -->
+  <section class="problem" id="desafio">
+    <div class="container">
+      <div class="title-line"><h2 class="accent-title">O problema</h2><hr></div>
+      <blockquote>
+        <span class="quote q-open" aria-hidden="true">“</span>
+        <p>Após a manutenção, os motores elétricos são testados em bancada, mas atualmente não há monitoramento contínuo de parâmetros críticos, como vibração e temperatura.</p>
+        <span class="quote q-close" aria-hidden="true">”</span>
+        <cite>Máquinas elétricas usinagem e caldeiraria LTDA</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- POR QUE -->
+  <section class="why" id="funcionamento">
+    <div class="container">
+      <h2 class="why-title">Por que <img class="logo-inline" src="img/novacore-logo.png" alt="Nova Core">?</h2>
+      <img class="why-shapes"
+           src="img/por-que-formas.png"
+           alt="Por que Nova Core: suporte à manutenção preditiva, redução de custos operacionais, maior confiabilidade dos equipamentos e detecção antecipada de falhas"
+           loading="lazy">
+    </div>
+  </section>
+
+  <!-- FUNCIONALIDADES -->
+  <section class="features container" id="funcionalidades">
+    <h2>Funcionalidades</h2>
+    <ol class="feat-list">
+      <li><b>01</b><span>Login e cadastro de usuários</span></li>
+      <li><b>05</b><span>Gráficos de acompanhamento em tempo real</span></li>
+      <li><b>02</b><span>Cadastro, gerenciamento e visualização de motores</span></li>
+      <li><b>06</b><span>Notificações e alertas de falhas</span></li>
+      <li><b>03</b><span>Dashboard de monitoramento</span></li>
+      <li><b>07</b><span>Filtros de período para análise histórica</span></li>
+      <li><b>04</b><span>Criação de PDF</span></li>
+      <li><b>08</b><span>ChatBot</span></li>
+    </ol>
+  </section>
+
+    <!-- EQUIPE -->
+    <section class="team container" id="equipe">
+      <h2>Equipe</h2>
+      <div class="team-grid">
+        <figure><img src="img/ana-luiza.png" alt="Foto de Ana Luiza" loading="lazy"><figcaption>Ana Luiza</figcaption></figure>
+        <figure><img src="img/maria-clara.png" alt="Foto de Maria Clara" loading="lazy"><figcaption>Maria Clara</figcaption></figure>
+        <figure><img src="img/marina.png" alt="Foto de Marina" loading="lazy"><figcaption>Marina</figcaption></figure>
+        <figure><img src="img/monica.png" alt="Foto de Mônica" loading="lazy"><figcaption>Mônica</figcaption></figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#inicio" class="logo-mark" aria-label="Voltar ao topo"><img src="img/novacore-logo-vertical.png" alt="Nova Core"></a>
+        <p>Monitoramento em tempo real de temperatura e vibração para motores elétricos.</p>
+      </div>
+
+      <nav class="footer-col" aria-label="Navegação do rodapé">
+        <h3>Navegação</h3>
+        <a href="#inicio">Início</a>
+        <a href="#desafio">Desafio</a>
+        <a href="#funcionalidades">Funcionalidades</a>
+        <a href="#funcionamento">Funcionamento</a>
+        <a href="#equipe">Equipe</a>
+      </nav>
+
+      <div class="footer-col">
+        <h3>Projeto</h3>
+        <p>Manutenção preditiva</p>
+        <p>Desenvolvido para<br>Máquinas elétricas usinagem e caldeiraria LTDA</p>
+        <a href="https://github.com/MonicaJunquetti/novacore" class="footer-cta" target="_blank" rel="noopener noreferrer">Ver arquitetura</a>      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <small>© 2026 Nova Core. Todos os direitos reservados.</small>
+      <a href="#inicio">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
